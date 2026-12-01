@@ -1,0 +1,5 @@
+# Dependencies — use a virtualenv (see README):
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# or with uv: uv pip install -r requirements.txt
+requests>=2.32.0
+pytest>=8.0.0

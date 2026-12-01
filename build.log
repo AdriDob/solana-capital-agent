@@ -1,0 +1,35 @@
+Now the core modules.
+
+Now the tests.
+
+All 18 tests pass. Quick smoke test of the CLI, then docs.
+
+End-to-end works — agent DCA'd USDC→SOL over 3 cycles with full decision logs. Now the docs.
+
+Live RPC verification works — it read a real mainnet wallet (9.3M SOL, 2 stable tokens). Adding egg-info to .gitignore and wrapping up.
+
+Done. Built a complete MVP bounty entry — **Solana Capital Agent**, a simulated-first autonomous treasury agent.
+
+## What it does
+- **Agent loop** (`agent.py`): observe → decide → quote → simulate → log → repeat, with structured JSON decision logs to stdout + `state/ledger.json`
+- **Strategy engine** (`strategy.py`): transparent policy — hold ~75% NAV in USDC/USDT, DCA stablecoin surplus into SOL at 10%/cycle, de-risk SOL→USDC when underweight; risk gates for per-trade cap, min trade size, daily trade cap, and a SOL gas reserve
+- **Real on-chain reads** (`rpc.py`): public `getBalance` / `getTokenAccountsByOwner` + Jupiter price API — verified live against mainnet (fetched a real wallet: 9.3M SOL, 2 stable tokens)
+- **Jupiter quotes** (`jupiter.py`): read-only `/quote` endpoint only — never `/swap` or `/build`; falls back to a conservative simulated quote (30 bps haircut) when unreachable
+- **Paper ledger** (`ledger.py`): JSON-persisted balances + append-only trade log with quote source/route/price impact per fill
+- **Zero keys, zero transactions** — by design, per constraints
+
+## Files created
+```
+pyproject.toml  pytest.ini  requirements.txt  .env.example  .gitignore
+src/capital_agent/{__init__,__main__,agent,cli,config,jupiter,ledger,models,rpc,strategy}.py
+tests/{conftest,test_strategy,test_ledger,test_agent}.py
+README.md  DEMO.md  SUBMISSION.md
+```
+
+## Verification
+- **Tests: 18/18 passing** (`pytest -q`, 0.06s) — strategy boundaries, DCA math, caps, reserve protection, ledger round-trips, multi-cycle agent runs with mocked Jupiter
+- **CLI smoke test**: `capital-agent --reset --cycles 3` ran end-to-end; stable_pct decayed 87.0% → 84.7% toward the 75% target with correct tranche sizing
+- `capital-agent --report` prints ledger summary; `--wallet <addr>` verified against live mainnet RPC
+
+## For the human
+`SUBMISSION.md` has the exact earn.superteam.fun steps: push repo public → submit listing URL → paste description (included) → connect Solana wallet for payout only. `DEMO.md` contains reproducible commands + expected output for an optional demo video. Deadline 2026-12-24.

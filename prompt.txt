@@ -1,0 +1,16 @@
+You are building a paid bounty entry. Work ONLY inside this directory (it is empty — scaffold a new project).
+
+Bounty: "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards"
+Platform: Superteam Earn (earn.superteam.fun) — listing slug: build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
+Reward: 500 USDC, deadline 2026-12-24, sponsor OOBE Protocol. 31 submissions already — quality/differentiation matters.
+
+Build a working MVP: an autonomous capital-management agent for Solana that demonstrates real on-chain capability. Requirements for a competitive entry:
+- Public GitHub-ready repo structure (package.json/pyproject, README with architecture + how to run)
+- A runnable agent loop: reads Solana wallet/positions (public RPC), applies a transparent strategy policy (e.g. stablecoin yield routing, DCA, risk limits), executes or simulates swaps via Jupiter/DFlow-style quotes, and logs decisions
+- Simulated-first mode (no real funds) with clear paper-trading ledger; optional mainnet-read-only mode
+- Tests for the strategy engine and agent loop; a short DEMO.md with screenshots-as-text or asciinema-style walkthrough description
+- SUBMISSION.md: exact steps the human follows to submit on earn.superteam.fun (account, wallet connect for payout, what to paste)
+
+Constraints: do NOT send on-chain transactions, do NOT ask for private keys, do NOT contact external submission APIs. The human reviews and submits.
+
+Deliver: working code + tests passing + README + SUBMISSION.md. Report files created and test results at the end.

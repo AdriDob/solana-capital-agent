@@ -1,0 +1,20 @@
+{
+ "id": "superteam-capital-agent-500",
+ "status": "awaiting_approval",
+ "pid": 115745,
+ "title": "Build an Autonomous Capital Agent on Solana",
+ "reward": 500.0,
+ "platform": "superteam",
+ "deadline": "2026-12-24",
+ "started_at": "2026-12-01T15:00:00+00:00",
+ "notes": [
+  "incomplete",
+  "est_ledger,test_agent}.py\nREADME.md  DEMO.md  SUBMISSION.md\n```\n\n## Verification\n- **Tests: 18/18 passing** (`pytest -q`, 0.06s) \u2014 strategy boundaries, DCA math, caps, reserve protection, ledger round-trips, multi-cycle agent runs with mocked Jupiter\n- **CLI smoke test**: `capital-agent --reset --cycles 3` ran end-to-end; stable_pct decayed 87.0% \u2192 84.7% toward the 75% target with correct tranche sizing\n- `capital-agent --report` prints ledger summary; `--wallet <addr>` verified against live mainnet RPC\n\n## For the human\n`SUBMISSION.md` has the exact earn.superteam.fun steps: push repo public \u2192 submit listing URL \u2192 paste description (included) \u2192 connect Solana wallet for payout only. `DEMO.md` contains reproducible commands + expected output for an optional demo video. Deadline 2026-12-24."
+ ],
+ "updated_at": "2026-12-01T17:22:54.867106+00:00",
+ "next_steps": [
+  "cd /home/adriel/.ownex/devbounty_autopilot/jobs/superteam-capital-agent-500",
+  "review SUBMISSION.md + DEMO.md + README.md; run: pytest -q (18 tests)",
+  "create public GitHub repo, push this dir, then submit on earn.superteam.fun listing 'build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards' \u2014 human submits (agentAccess=HUMAN_ONLY)"
+ ]
+}
