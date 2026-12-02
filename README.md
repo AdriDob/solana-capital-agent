@@ -1,32 +1,42 @@
 # Solana Capital Agent
 
-An **autonomous capital-management agent for Solana** — simulated-first, with
-optional mainnet **read-only** observation. It runs a transparent treasury
-policy (stablecoin yield routing + bounded SOL DCA), fetches real Jupiter
-swap quotes, maintains an auditable paper-trading ledger, and logs every
-decision as structured JSON.
+An **autonomous capital-management agent for Solana** — simulated-first,
+with real on-chain observation. It runs a transparent treasury policy
+(stablecoin yield routing + bounded SOL DCA), reads **real wallet
+holdings** over public RPC, fetches real Jupiter swap quotes, maintains
+an auditable paper-trading ledger, and logs every decision as a complete
+JSON journal (observed state → decision → quote → fill → resulting state).
 
 > **Safety:** this agent **never sends on-chain transactions and never asks
 > for private keys.** In paper mode it simulates fills against live Jupiter
-> quotes. In `--wallet` mode it only *reads* public balances via RPC.
+> quotes. In `--watch` mode it only *reads* public balances via RPC — no
+> keys, no signing, nothing broadcast.
 
 ## Features
 
 - **Agent loop**: observe → decide → quote → execute (simulated) → log → repeat
+- **Real portfolio tracker** (`--watch`): fetches native SOL + *all* SPL
+  token accounts for any Solana address via `getTokenAccountsByOwner`
+  (both token programs), decodes amounts, maps mint→symbol, marks holdings
+  to market with the Jupiter price API, and records a `holdings` snapshot
+  in the ledger every cycle
+- **Decision journal**: every cycle logs `observed_state` (real balances +
+  prices) → `decision` (policy actions + reasons) → `executed` (the real
+  Jupiter quote used) → `resulting_state` (ledger after the simulated fill)
 - **Transparent strategy engine**: stablecoin-first treasury targeting
   `TARGET_STABLE_PCT` of NAV in USDC/USDT; surplus stables are DCA'd into SOL;
   underweight stables trigger de-risking SOL→USDC; SOL gas reserve always kept
 - **Risk limits**: per-trade cap (`MAX_TRADE_PCT` of NAV), minimum trade size,
   daily trade cap, SOL reserve floor, Jupiter slippage bound
-- **Real quotes**: uses the Jupiter quote API (`quote-api.jup.ag/v6`) —
+- **Real quotes**: uses the Jupiter swap quote API (`api.jup.ag/swap/v1`) —
   read-only; falls back to a conservative simulated quote (30 bps haircut)
   when the API is unreachable
 - **Paper-trading ledger**: JSON-persisted balances + append-only trade log
-  with quote source, route, and price impact for every fill
-- **Read-only mainnet mode**: point `--wallet` at any Solana address to
-  observe real SOL + SPL stablecoin balances over public RPC
-- **Fully tested**: 18 pytest cases covering strategy math, risk gates,
-  ledger persistence, and the agent loop
+  + holdings snapshots, with quote source, route, and price impact for
+  every fill
+- **Fully tested**: 30 pytest cases covering strategy math, risk gates,
+  ledger persistence, portfolio parsing, the decision journal, and the
+  `--watch` flow — all offline with mocked RPC/quotes
 
 ## Architecture
 
@@ -52,11 +62,12 @@ decision as structured JSON.
 |---|---|
 | `config.py` | Env-driven config; safe defaults for simulation |
 | `models.py` | `Portfolio`, `TokenBalance`, `TradeQuote`, `Action` |
-| `rpc.py` | Read-only Solana JSON-RPC: `getBalance`, `getTokenAccountsByOwner`, Jupiter price |
+| `rpc.py` | Read-only Solana JSON-RPC: `getBalance`, token accounts, SOL price |
+| `portfolio.py` | `PortfolioTracker`: all SPL holdings + batch USD prices → snapshots |
 | `jupiter.py` | Jupiter `/quote` client (quotes only — never `/swap` or `/build`) |
 | `strategy.py` | Deterministic policy + risk gates → `Action`s |
-| `ledger.py` | Paper balances, trade log, JSON persistence |
-| `agent.py` | The observe-decide-execute-log loop |
+| `ledger.py` | Paper balances, trade log, holdings snapshots, JSON persistence |
+| `agent.py` | The observe-decide-execute-log loop + decision journal |
 | `cli.py` | `capital-agent` entrypoint |
 
 ## Quick start
@@ -76,6 +87,22 @@ capital-agent --interval 60
 capital-agent --report
 ```
 
+### Watch a real wallet (read-only)
+
+```bash
+capital-agent --watch <ANY_SOLANA_ADDRESS> --cycles 5 --interval 30
+```
+
+`--watch` (alias for the same thing as `--wallet`) runs the full agent
+loop against **real on-chain state**: every cycle fetches the address's
+actual SOL + SPL token balances, records a `holdings` snapshot in the
+ledger, marks everything to market with live prices, and journals the
+decision trace. On the first cycle the fresh paper wallet adopts the
+observed SOL/stable balances so simulated fills settle realistically.
+Nothing is signed or broadcast — see [`DEMO_RUN.md`](DEMO_RUN.md) for a
+real run against a live exchange hot wallet and the committed
+[`state/demo_ledger.json`](state/demo_ledger.json) it produced.
+
 ### Configuration
 
 Copy `.env.example` to `.env` or use env vars / CLI flags:
@@ -83,7 +110,7 @@ Copy `.env.example` to `.env` or use env vars / CLI flags:
 | Variable | Default | Meaning |
 |---|---|---|
 | `SOLANA_RPC_URL` | `https://api.mainnet-beta.solana.com` | Public RPC endpoint |
-| `JUPITER_QUOTE_URL` | `https://quote-api.jup.ag/v6/quote` | Jupiter quote API |
+| `JUPITER_QUOTE_URL` | `https://api.jup.ag/swap/v1/quote` | Jupiter quote API |
 | `LEDGER_PATH` | `state/ledger.json` | Paper ledger location |
 | `WALLET` | — | Solana address for read-only observation |
 | `INITIAL_USDC` / `INITIAL_SOL` | `1000` / `1` | Paper wallet starting balances |
@@ -100,11 +127,17 @@ Copy `.env.example` to `.env` or use env vars / CLI flags:
 
 ```bash
 capital-agent --wallet <ANY_SOLANA_ADDRESS> --cycles 5 --interval 30
+# or equivalently:
+capital-agent --watch <ANY_SOLANA_ADDRESS> --cycles 5 --interval 30
 ```
 
-The agent fetches real SOL and SPL stablecoin balances over public RPC,
-marks the portfolio to market with live prices, and logs what it *would* do.
-Paper fills still settle against the paper ledger — no funds move.
+The agent fetches real SOL and **all** SPL token balances over public RPC
+(`getBalance`, `getTokenAccountsByOwner` on both token programs), decodes
+mint→amount, prices holdings via the Jupiter price API, and logs a full
+`observed_state → decision → quote → fill → resulting_state` journal with
+`"mode": "live-readonly"`. Holdings snapshots accumulate under
+`holdings[]` in the ledger. Paper fills still settle against the paper
+ledger — no funds move.
 
 ## Strategy policy (transparent)
 
@@ -119,12 +152,16 @@ Each cycle the engine computes `stable_pct = stable_usd / NAV`:
 - **Any time** → `hold` if the daily trade cap is reached.
 
 Every decision — including holds — is logged with the full portfolio
-snapshot and reasoning, so the policy is fully auditable.
+snapshot and reasoning, so the policy is fully auditable. Each journal
+entry chains: `observed_state` (real on-chain holdings + prices) →
+`decision` (actions + reasons) → `executed` (real Jupiter quote +
+simulated fill) → `resulting_state` (ledger after settlement).
 
 ## Tests
 
 ```bash
-pytest -q        # 18 tests: strategy math, risk gates, ledger, agent loop
+pytest -q        # 30 tests: strategy math, risk gates, ledger, agent
+                 # loop, portfolio parsing, decision journal, --watch flow
 ```
 
 ## Project layout
@@ -139,6 +176,8 @@ pytest -q        # 18 tests: strategy math, risk gates, ledger, agent loop
 ├── state/                 # ledger output (gitignored)
 ├── README.md
 ├── DEMO.md
+├── DEMO_RUN.md            # real-data run walkthrough
+├── state/demo_ledger.json # committed ledger from that run
 └── SUBMISSION.md
 ```
 

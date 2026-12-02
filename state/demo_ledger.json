@@ -1,0 +1,2810 @@
+{
+  "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+  "sol": 2324816.5215084255,
+  "stables": {
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 64102875.282986
+  },
+  "sol_price_usd": 72.40728809291889,
+  "trades": [
+    {
+      "ts": "2026-12-02T19:13:30+00:00",
+      "input_mint": "So11111111111111111111111111111111111111112",
+      "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "amount_in": 2325062.294292595,
+      "amount_out": 21367933.608627,
+      "usd_in": 168389923.40167284,
+      "usd_out": 21367933.608627,
+      "quote_source": "jupiter",
+      "price_impact_pct": 87.31386289228591,
+      "route": "Perps"
+    },
+    {
+      "ts": "2026-12-02T19:13:33+00:00",
+      "input_mint": "So11111111111111111111111111111111111111112",
+      "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "amount_in": 2325062.308330658,
+      "amount_out": 21366710.474195,
+      "usd_in": 168351456.39328495,
+      "usd_out": 21366710.474195,
+      "quote_source": "jupiter",
+      "price_impact_pct": 87.31455285172073,
+      "route": "Pump.fun Amm"
+    },
+    {
+      "ts": "2026-12-02T19:13:37+00:00",
+      "input_mint": "So11111111111111111111111111111111111111112",
+      "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "amount_in": 2325062.308330658,
+      "amount_out": 21367040.713994,
+      "usd_in": 168351456.39328495,
+      "usd_out": 21367040.713994,
+      "quote_source": "jupiter",
+      "price_impact_pct": 87.31507667154197,
+      "route": "Raydium"
+    }
+  ],
+  "decisions": [
+    {
+      "ts": "2026-12-02T19:13:30+00:00",
+      "mode": "live-readonly",
+      "observed_state": {
+        "source": "rpc",
+        "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "sol_lamports": 9300003432462337,
+        "sol": 9300003.432462,
+        "sol_price_usd": 72.42,
+        "total_usd": 673559693.61,
+        "stable_usd": 17797.77,
+        "stable_pct": 0.0,
+        "holdings": [
+          {
+            "mint": "HAHvgEWhVyxqNukxJHaAyZYRzmeeegwvgQ3o61GFpump",
+            "symbol": "HAHv",
+            "amount": 750000000.0,
+            "decimals": 6,
+            "usd_price": 2.1676824597099923e-05,
+            "usd_value": 16257.62
+          },
+          {
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "amount": 1190.48617,
+            "decimals": 6,
+            "usd_price": 1.0,
+            "usd_value": 1190.49
+          },
+          {
+            "mint": "FYZzdcmPXC4JSSS6iwCbZbViSPBf5TBxsugWo9supump",
+            "symbol": "FYZz",
+            "amount": 117295024.599407,
+            "decimals": 6,
+            "usd_price": 2.9801580343814785e-06,
+            "usd_value": 349.56
+          },
+          {
+            "mint": "8aVPsJpyPBpi5ZpBCygGbBAk8JRaEiYHL9eMqkCqpump",
+            "symbol": "8aVP",
+            "amount": 26499.076838,
+            "decimals": 6,
+            "usd_price": 3.361432517819794e-06,
+            "usd_value": 0.09
+          },
+          {
+            "mint": "5xmnJLPMAgHSpLDR5GMuBWokw7yNdBCHBsV8ooAxpump",
+            "symbol": "5xmn",
+            "amount": 13984.0,
+            "decimals": 6,
+            "usd_price": 1.1854732083500397e-06,
+            "usd_value": 0.02
+          },
+          {
+            "mint": "CHWqgrCM9BsRM6Mhd75sHbUsSNFNW8azTyjjqNLfK3Ue",
+            "symbol": "CHWq",
+            "amount": 1253551151.8525,
+            "decimals": 4,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "mGdZhfuFWbhwNH88WuyeTDqMhaoh361QJZXHZsbpump",
+            "symbol": "mGdZ",
+            "amount": 69.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "Aa5zG4HshyhcPKpuRdpaQjjYcFh3zjqP6cwwZLJWgkGk",
+            "symbol": "Aa5z",
+            "amount": 1.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "38vyLiaich8GD5WQ12VazbLd56ofwhscbbo6FhMLpump",
+            "symbol": "38vy",
+            "amount": 1.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "36Z9Zfda8RSgcBoKa325VjPZLNH8AGUSBX6WPUAnwZLu",
+            "symbol": "36Z9",
+            "amount": 1.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "H2Ge6JA7acFJGH2ECwTLazWtAMYy4xwqY9LC71HXpump",
+            "symbol": "H2Ge",
+            "amount": 1000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "DVFELzJcFKoWwW212wSAHQ1yrUYAGoYG73NiK3fkKog",
+            "symbol": "DVFE",
+            "amount": 42985435.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "Ad3YmebDhzjtJMEo6jnZysnQa1hcgBG2gnvXUGHgQfrk",
+            "symbol": "Ad3Y",
+            "amount": 1754132.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "AqdpnT6XMj45GRMypUsw5xa5j5UwAKkf4etMr8xhLATv",
+            "symbol": "Aqdp",
+            "amount": 400000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "H9JKTSXRFR85TnHjsHReqFYGhkjF6p2WRuTHUXGGY8W1",
+            "symbol": "H9JK",
+            "amount": 10000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "4fwCUiZ8qaddK3WFLXazXRtpYpHc39iYLnEfF7KjmoEy",
+            "symbol": "4fwC",
+            "amount": 100.0,
+            "decimals": 9,
+            "usd_price": 1.8211174528994307e-05,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "AQCq97gywgAvsUVMr1SMYCq1pu541evPEPUcXfG8tWsn",
+            "symbol": "AQCq",
+            "amount": 70000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "GBM7ESpGGmcGWgGQ2JjeeMc38n7u3L4tV5vo6qrry5dy",
+            "symbol": "GBM7",
+            "amount": 25000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "5evN2exivZXJfLaA1KhHfiJKWfwH8znqyH36w1SFz89Y",
+            "symbol": "5evN",
+            "amount": 16.468089,
+            "decimals": 6,
+            "usd_price": 0.00023703030816791436,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "4fdzmFns1pCD63Hx2deXTMi6Kjjw1nnbw6wnKN6GedYk",
+            "symbol": "4fdz",
+            "amount": 100.83838,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "12FTJUsDUvt3S6JrjBPGraAPgkYqdNt2SD4BphAM1bQF",
+            "symbol": "12FT",
+            "amount": 1.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "DiAgBHqYyzQZo5BN1myKLUdfa56V7iMVBSetJ8JynR8V",
+            "symbol": "DiAg",
+            "amount": 2.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "HHjoYwUp5aU6pnrvN4s2pwEErwXNZKhxKGYjRJMoBjLw",
+            "symbol": "HHjo",
+            "amount": 52.78187,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "9EYTtev2ZzVg9be3qReFP3qAiP66moVhCXfd6NzBpump",
+            "symbol": "9EYT",
+            "amount": 100000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "SJWKUQ8hcSjxizfVGmAB9Rb97znrXFHbRiad2J1pump",
+            "symbol": "SJWK",
+            "amount": 501.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "G91Hm9fDow8ZanaNg9gcwFoXYAGGggsqJUEnD5Ks4ASv",
+            "symbol": "G91H",
+            "amount": 1.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "2qyncyLtknQZ233xDNsqS17AwzY1X26otL3m7zEspump",
+            "symbol": "2qyn",
+            "amount": 911.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "2ntsJEn11rYNPNd1iJjX1SuawYab1jw5NQbByXBKpump",
+            "symbol": "2nts",
+            "amount": 100000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "6KV7CvkJefwRQ4wVK4eA9UmF9yDdxAN791CqWJg4LF6A",
+            "symbol": "6KV7",
+            "amount": 629340504938343.5,
+            "decimals": 2,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "97d2okSHUrhfKetcXxXGCexd4woaeg3fQvTf154PfGPX",
+            "symbol": "97d2",
+            "amount": 100.0,
+            "decimals": 1,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "FPUnPo97dYWJgt6xJYjmzpss72p3wnZLszrwZ9ikURco",
+            "symbol": "FPUn",
+            "amount": 1.0,
+            "decimals": 1,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "3zRFHJU86vTe89wCaF17dju7hjd9J22qeTxdc1eB1iQM",
+            "symbol": "3zRF",
+            "amount": 25145.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "PENGUoVszabDpeaxqdCaGAQgqpZWxjTnPrJLX3gvqs6",
+            "symbol": "PENG",
+            "amount": 10000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "wjDvuFSyFQy2qgwwuPFaFk3FciP4aSmC8uMMtbK1RfT",
+            "symbol": "wjDv",
+            "amount": 5000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "CkL44nneSjZoUPdagft7mQBpqBjpH1AEhbWp33rRnraS",
+            "symbol": "CkL4",
+            "amount": 1000000000.0,
+            "decimals": 2,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "7BhNPiCp1sHhsHi4PvDsCtnHmn4Jg2p6RRFSUtHyp2UT",
+            "symbol": "7BhN",
+            "amount": 2500500.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+            "symbol": "mSoL",
+            "amount": 8.5787e-05,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "9FwBttHVkmTGECS8oveN26RTQYS4pjbyKf4K3C1jJZ7o",
+            "symbol": "9FwB",
+            "amount": 1.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "SRMuApVNdxXokk5GT7XD5cUUgXMBCoAz2LHeuAoKWRt",
+            "symbol": "SRMu",
+            "amount": 5751.235,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "5ezUXJUZHS4ka7XBnqMirBqkhuqMAMuHbG3nvG4pUMp",
+            "symbol": "5ezU",
+            "amount": 8794.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "3oEBc8fPY6UKfVtkL4WXdar9tGrdDsjWCpbo5hGEoiFP",
+            "symbol": "3oEB",
+            "amount": 30000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "HasS4cejDRiDqu7EpzKWkZzT14DMTMSTCGRwFMeedvam",
+            "symbol": "HasS",
+            "amount": 10000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "FCvFm3SbaHePAxQ9t6MPSbQPL36mfqnTBaHLznkpPmNL",
+            "symbol": "FCvF",
+            "amount": 1000000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "9NBmTViZYGchMSWzGtXbjFmNkU25Q2zVVPx1iwLwRXy2",
+            "symbol": "9NBm",
+            "amount": 9510000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+            "symbol": "jtoj",
+            "amount": 17000013.898066092,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "6P4yBuWs6XnFf9hwyDsHVoqP4PnKtzKkcLhm4YFTyvWz",
+            "symbol": "6P4y",
+            "amount": 50.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "D7A7iQtrgPKxmFb8Yo2UfquyF9Tabd554tSfQZMUpump",
+            "symbol": "D7A7",
+            "amount": 3.37466,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "8wXtPeU6557ETkp9WHFY1n1EcU6NxDvbAggHGsMYiHsB",
+            "symbol": "8wXt",
+            "amount": 11.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "HS4t4uzKvW57vuRLUw2Pt4UVLT3Yp7XGnLodL6zghcmz",
+            "symbol": "HS4t",
+            "amount": 17926800.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "E4s6HszB8hMXL3ZihQdiaUX32N8TKHtLtnpdnZpgUUa2",
+            "symbol": "E4s6",
+            "amount": 5000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          }
+        ],
+        "holdings_total": 3145
+      },
+      "portfolio": {
+        "total_usd": 673559693.61,
+        "sol": 9300003.432462,
+        "stable_usd": 17797.77,
+        "stable_pct": 0.0,
+        "sol_price_usd": 72.42
+      },
+      "trades_today": 0,
+      "decision": {
+        "trades_today": 0,
+        "actions": [
+          {
+            "kind": "swap",
+            "reason": "stable allocation 0.0% below target 75.0%; de-risk $168389923.40 of SOL into USDC",
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.294292595,
+            "usd_value": 168389923.40167284,
+            "metadata": {
+              "stable_pct": 0.0,
+              "target_stable_pct": 0.75,
+              "mode": "de_risk_to_stable"
+            }
+          }
+        ]
+      },
+      "actions": [
+        {
+          "kind": "swap",
+          "reason": "stable allocation 0.0% below target 75.0%; de-risk $168389923.40 of SOL into USDC",
+          "input_mint": "So11111111111111111111111111111111111111112",
+          "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "amount_in": 2325062.294292595,
+          "usd_value": 168389923.40167284,
+          "metadata": {
+            "stable_pct": 0.0,
+            "target_stable_pct": 0.75,
+            "mode": "de_risk_to_stable"
+          }
+        }
+      ],
+      "executed": [
+        {
+          "status": "filled(simulated)",
+          "action": {
+            "kind": "swap",
+            "reason": "stable allocation 0.0% below target 75.0%; de-risk $168389923.40 of SOL into USDC",
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.294292595,
+            "usd_value": 168389923.40167284,
+            "metadata": {
+              "stable_pct": 0.0,
+              "target_stable_pct": 0.75,
+              "mode": "de_risk_to_stable"
+            }
+          },
+          "quote": {
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.294292595,
+            "amount_out": 21367933.608627,
+            "price_usd_in": 72.4238330366567,
+            "price_usd_out": 1.0,
+            "price_impact_pct": 87.31386289228591,
+            "route_summary": "Perps",
+            "source": "jupiter"
+          },
+          "trade": {
+            "ts": "2026-12-02T19:13:30+00:00",
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.294292595,
+            "amount_out": 21367933.608627,
+            "usd_in": 168389923.40167284,
+            "usd_out": 21367933.608627,
+            "quote_source": "jupiter",
+            "price_impact_pct": 87.31386289228591,
+            "route": "Perps"
+          }
+        }
+      ],
+      "resulting_state": {
+        "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "sol": 6974941.13817,
+        "sol_lamports": 6974941138169741,
+        "sol_price_usd": 72.42,
+        "stables": {
+          "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 21369124.094797
+        },
+        "stable_usd": 21369124.09,
+        "total_usd": 526521096.53,
+        "trades": 1
+      }
+    },
+    {
+      "ts": "2026-12-02T19:13:33+00:00",
+      "mode": "live-readonly",
+      "observed_state": {
+        "source": "rpc",
+        "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "sol_lamports": 9300003432462337,
+        "sol": 9300003.432462,
+        "sol_price_usd": 72.41,
+        "total_usd": 673405825.57,
+        "stable_usd": 17797.77,
+        "stable_pct": 0.0,
+        "holdings": [
+          {
+            "mint": "HAHvgEWhVyxqNukxJHaAyZYRzmeeegwvgQ3o61GFpump",
+            "symbol": "HAHv",
+            "amount": 750000000.0,
+            "decimals": 6,
+            "usd_price": 2.1676824597099923e-05,
+            "usd_value": 16257.62
+          },
+          {
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "amount": 1190.48617,
+            "decimals": 6,
+            "usd_price": 1.0,
+            "usd_value": 1190.49
+          },
+          {
+            "mint": "FYZzdcmPXC4JSSS6iwCbZbViSPBf5TBxsugWo9supump",
+            "symbol": "FYZz",
+            "amount": 117295024.599407,
+            "decimals": 6,
+            "usd_price": 2.9801580343814785e-06,
+            "usd_value": 349.56
+          },
+          {
+            "mint": "8aVPsJpyPBpi5ZpBCygGbBAk8JRaEiYHL9eMqkCqpump",
+            "symbol": "8aVP",
+            "amount": 26499.076838,
+            "decimals": 6,
+            "usd_price": 3.361432517819794e-06,
+            "usd_value": 0.09
+          },
+          {
+            "mint": "5xmnJLPMAgHSpLDR5GMuBWokw7yNdBCHBsV8ooAxpump",
+            "symbol": "5xmn",
+            "amount": 13984.0,
+            "decimals": 6,
+            "usd_price": 1.1854732083500397e-06,
+            "usd_value": 0.02
+          },
+          {
+            "mint": "CHWqgrCM9BsRM6Mhd75sHbUsSNFNW8azTyjjqNLfK3Ue",
+            "symbol": "CHWq",
+            "amount": 1253551151.8525,
+            "decimals": 4,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "mGdZhfuFWbhwNH88WuyeTDqMhaoh361QJZXHZsbpump",
+            "symbol": "mGdZ",
+            "amount": 69.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "Aa5zG4HshyhcPKpuRdpaQjjYcFh3zjqP6cwwZLJWgkGk",
+            "symbol": "Aa5z",
+            "amount": 1.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "38vyLiaich8GD5WQ12VazbLd56ofwhscbbo6FhMLpump",
+            "symbol": "38vy",
+            "amount": 1.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "36Z9Zfda8RSgcBoKa325VjPZLNH8AGUSBX6WPUAnwZLu",
+            "symbol": "36Z9",
+            "amount": 1.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "H2Ge6JA7acFJGH2ECwTLazWtAMYy4xwqY9LC71HXpump",
+            "symbol": "H2Ge",
+            "amount": 1000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "DVFELzJcFKoWwW212wSAHQ1yrUYAGoYG73NiK3fkKog",
+            "symbol": "DVFE",
+            "amount": 42985435.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "Ad3YmebDhzjtJMEo6jnZysnQa1hcgBG2gnvXUGHgQfrk",
+            "symbol": "Ad3Y",
+            "amount": 1754132.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "AqdpnT6XMj45GRMypUsw5xa5j5UwAKkf4etMr8xhLATv",
+            "symbol": "Aqdp",
+            "amount": 400000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "H9JKTSXRFR85TnHjsHReqFYGhkjF6p2WRuTHUXGGY8W1",
+            "symbol": "H9JK",
+            "amount": 10000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "4fwCUiZ8qaddK3WFLXazXRtpYpHc39iYLnEfF7KjmoEy",
+            "symbol": "4fwC",
+            "amount": 100.0,
+            "decimals": 9,
+            "usd_price": 1.8211174528994307e-05,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "AQCq97gywgAvsUVMr1SMYCq1pu541evPEPUcXfG8tWsn",
+            "symbol": "AQCq",
+            "amount": 70000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "GBM7ESpGGmcGWgGQ2JjeeMc38n7u3L4tV5vo6qrry5dy",
+            "symbol": "GBM7",
+            "amount": 25000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "5evN2exivZXJfLaA1KhHfiJKWfwH8znqyH36w1SFz89Y",
+            "symbol": "5evN",
+            "amount": 16.468089,
+            "decimals": 6,
+            "usd_price": 0.00023703030816791436,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "4fdzmFns1pCD63Hx2deXTMi6Kjjw1nnbw6wnKN6GedYk",
+            "symbol": "4fdz",
+            "amount": 100.83838,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "12FTJUsDUvt3S6JrjBPGraAPgkYqdNt2SD4BphAM1bQF",
+            "symbol": "12FT",
+            "amount": 1.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "DiAgBHqYyzQZo5BN1myKLUdfa56V7iMVBSetJ8JynR8V",
+            "symbol": "DiAg",
+            "amount": 2.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "HHjoYwUp5aU6pnrvN4s2pwEErwXNZKhxKGYjRJMoBjLw",
+            "symbol": "HHjo",
+            "amount": 52.78187,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "9EYTtev2ZzVg9be3qReFP3qAiP66moVhCXfd6NzBpump",
+            "symbol": "9EYT",
+            "amount": 100000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "SJWKUQ8hcSjxizfVGmAB9Rb97znrXFHbRiad2J1pump",
+            "symbol": "SJWK",
+            "amount": 501.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "G91Hm9fDow8ZanaNg9gcwFoXYAGGggsqJUEnD5Ks4ASv",
+            "symbol": "G91H",
+            "amount": 1.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "2qyncyLtknQZ233xDNsqS17AwzY1X26otL3m7zEspump",
+            "symbol": "2qyn",
+            "amount": 911.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "2ntsJEn11rYNPNd1iJjX1SuawYab1jw5NQbByXBKpump",
+            "symbol": "2nts",
+            "amount": 100000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "6KV7CvkJefwRQ4wVK4eA9UmF9yDdxAN791CqWJg4LF6A",
+            "symbol": "6KV7",
+            "amount": 629340504938343.5,
+            "decimals": 2,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "97d2okSHUrhfKetcXxXGCexd4woaeg3fQvTf154PfGPX",
+            "symbol": "97d2",
+            "amount": 100.0,
+            "decimals": 1,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "FPUnPo97dYWJgt6xJYjmzpss72p3wnZLszrwZ9ikURco",
+            "symbol": "FPUn",
+            "amount": 1.0,
+            "decimals": 1,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "3zRFHJU86vTe89wCaF17dju7hjd9J22qeTxdc1eB1iQM",
+            "symbol": "3zRF",
+            "amount": 25145.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "PENGUoVszabDpeaxqdCaGAQgqpZWxjTnPrJLX3gvqs6",
+            "symbol": "PENG",
+            "amount": 10000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "wjDvuFSyFQy2qgwwuPFaFk3FciP4aSmC8uMMtbK1RfT",
+            "symbol": "wjDv",
+            "amount": 5000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "CkL44nneSjZoUPdagft7mQBpqBjpH1AEhbWp33rRnraS",
+            "symbol": "CkL4",
+            "amount": 1000000000.0,
+            "decimals": 2,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "7BhNPiCp1sHhsHi4PvDsCtnHmn4Jg2p6RRFSUtHyp2UT",
+            "symbol": "7BhN",
+            "amount": 2500500.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+            "symbol": "mSoL",
+            "amount": 8.5787e-05,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "9FwBttHVkmTGECS8oveN26RTQYS4pjbyKf4K3C1jJZ7o",
+            "symbol": "9FwB",
+            "amount": 1.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "SRMuApVNdxXokk5GT7XD5cUUgXMBCoAz2LHeuAoKWRt",
+            "symbol": "SRMu",
+            "amount": 5751.235,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "5ezUXJUZHS4ka7XBnqMirBqkhuqMAMuHbG3nvG4pUMp",
+            "symbol": "5ezU",
+            "amount": 8794.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "3oEBc8fPY6UKfVtkL4WXdar9tGrdDsjWCpbo5hGEoiFP",
+            "symbol": "3oEB",
+            "amount": 30000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "HasS4cejDRiDqu7EpzKWkZzT14DMTMSTCGRwFMeedvam",
+            "symbol": "HasS",
+            "amount": 10000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "FCvFm3SbaHePAxQ9t6MPSbQPL36mfqnTBaHLznkpPmNL",
+            "symbol": "FCvF",
+            "amount": 1000000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "9NBmTViZYGchMSWzGtXbjFmNkU25Q2zVVPx1iwLwRXy2",
+            "symbol": "9NBm",
+            "amount": 9510000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+            "symbol": "jtoj",
+            "amount": 17000013.898066092,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "6P4yBuWs6XnFf9hwyDsHVoqP4PnKtzKkcLhm4YFTyvWz",
+            "symbol": "6P4y",
+            "amount": 50.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "D7A7iQtrgPKxmFb8Yo2UfquyF9Tabd554tSfQZMUpump",
+            "symbol": "D7A7",
+            "amount": 3.37466,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "8wXtPeU6557ETkp9WHFY1n1EcU6NxDvbAggHGsMYiHsB",
+            "symbol": "8wXt",
+            "amount": 11.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "HS4t4uzKvW57vuRLUw2Pt4UVLT3Yp7XGnLodL6zghcmz",
+            "symbol": "HS4t",
+            "amount": 17926800.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "E4s6HszB8hMXL3ZihQdiaUX32N8TKHtLtnpdnZpgUUa2",
+            "symbol": "E4s6",
+            "amount": 5000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          }
+        ],
+        "holdings_total": 3145
+      },
+      "portfolio": {
+        "total_usd": 673405825.57,
+        "sol": 9300003.432462,
+        "stable_usd": 17797.77,
+        "stable_pct": 0.0,
+        "sol_price_usd": 72.41
+      },
+      "trades_today": 1,
+      "decision": {
+        "trades_today": 1,
+        "actions": [
+          {
+            "kind": "swap",
+            "reason": "stable allocation 0.0% below target 75.0%; de-risk $168351456.39 of SOL into USDC",
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.308330658,
+            "usd_value": 168351456.39328495,
+            "metadata": {
+              "stable_pct": 0.0,
+              "target_stable_pct": 0.75,
+              "mode": "de_risk_to_stable"
+            }
+          }
+        ]
+      },
+      "actions": [
+        {
+          "kind": "swap",
+          "reason": "stable allocation 0.0% below target 75.0%; de-risk $168351456.39 of SOL into USDC",
+          "input_mint": "So11111111111111111111111111111111111111112",
+          "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "amount_in": 2325062.308330658,
+          "usd_value": 168351456.39328495,
+          "metadata": {
+            "stable_pct": 0.0,
+            "target_stable_pct": 0.75,
+            "mode": "de_risk_to_stable"
+          }
+        }
+      ],
+      "executed": [
+        {
+          "status": "filled(simulated)",
+          "action": {
+            "kind": "swap",
+            "reason": "stable allocation 0.0% below target 75.0%; de-risk $168351456.39 of SOL into USDC",
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.308330658,
+            "usd_value": 168351456.39328495,
+            "metadata": {
+              "stable_pct": 0.0,
+              "target_stable_pct": 0.75,
+              "mode": "de_risk_to_stable"
+            }
+          },
+          "quote": {
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.308330658,
+            "amount_out": 21366710.474195,
+            "price_usd_in": 72.40728809291889,
+            "price_usd_out": 1.0,
+            "price_impact_pct": 87.31455285172073,
+            "route_summary": "Pump.fun Amm",
+            "source": "jupiter"
+          },
+          "trade": {
+            "ts": "2026-12-02T19:13:33+00:00",
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.308330658,
+            "amount_out": 21366710.474195,
+            "usd_in": 168351456.39328495,
+            "usd_out": 21366710.474195,
+            "quote_source": "jupiter",
+            "price_impact_pct": 87.31455285172073,
+            "route": "Pump.fun Amm"
+          }
+        }
+      ],
+      "resulting_state": {
+        "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "sol": 4649878.829839,
+        "sol_lamports": 4649878829839083,
+        "sol_price_usd": 72.41,
+        "stables": {
+          "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 42735834.568992
+        },
+        "stable_usd": 42735834.57,
+        "total_usd": 379420950.6,
+        "trades": 2
+      }
+    },
+    {
+      "ts": "2026-12-02T19:13:37+00:00",
+      "mode": "live-readonly",
+      "observed_state": {
+        "source": "rpc",
+        "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "sol_lamports": 9300003432462337,
+        "sol": 9300003.432462,
+        "sol_price_usd": 72.41,
+        "total_usd": 673405825.57,
+        "stable_usd": 17797.77,
+        "stable_pct": 0.0,
+        "holdings": [
+          {
+            "mint": "HAHvgEWhVyxqNukxJHaAyZYRzmeeegwvgQ3o61GFpump",
+            "symbol": "HAHv",
+            "amount": 750000000.0,
+            "decimals": 6,
+            "usd_price": 2.1676824597099923e-05,
+            "usd_value": 16257.62
+          },
+          {
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "symbol": "USDC",
+            "amount": 1190.48617,
+            "decimals": 6,
+            "usd_price": 1.0,
+            "usd_value": 1190.49
+          },
+          {
+            "mint": "FYZzdcmPXC4JSSS6iwCbZbViSPBf5TBxsugWo9supump",
+            "symbol": "FYZz",
+            "amount": 117295024.599407,
+            "decimals": 6,
+            "usd_price": 2.9801580343814785e-06,
+            "usd_value": 349.56
+          },
+          {
+            "mint": "8aVPsJpyPBpi5ZpBCygGbBAk8JRaEiYHL9eMqkCqpump",
+            "symbol": "8aVP",
+            "amount": 26499.076838,
+            "decimals": 6,
+            "usd_price": 3.361432517819794e-06,
+            "usd_value": 0.09
+          },
+          {
+            "mint": "5xmnJLPMAgHSpLDR5GMuBWokw7yNdBCHBsV8ooAxpump",
+            "symbol": "5xmn",
+            "amount": 13984.0,
+            "decimals": 6,
+            "usd_price": 1.1854732083500397e-06,
+            "usd_value": 0.02
+          },
+          {
+            "mint": "CHWqgrCM9BsRM6Mhd75sHbUsSNFNW8azTyjjqNLfK3Ue",
+            "symbol": "CHWq",
+            "amount": 1253551151.8525,
+            "decimals": 4,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "mGdZhfuFWbhwNH88WuyeTDqMhaoh361QJZXHZsbpump",
+            "symbol": "mGdZ",
+            "amount": 69.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "Aa5zG4HshyhcPKpuRdpaQjjYcFh3zjqP6cwwZLJWgkGk",
+            "symbol": "Aa5z",
+            "amount": 1.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "38vyLiaich8GD5WQ12VazbLd56ofwhscbbo6FhMLpump",
+            "symbol": "38vy",
+            "amount": 1.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "36Z9Zfda8RSgcBoKa325VjPZLNH8AGUSBX6WPUAnwZLu",
+            "symbol": "36Z9",
+            "amount": 1.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "H2Ge6JA7acFJGH2ECwTLazWtAMYy4xwqY9LC71HXpump",
+            "symbol": "H2Ge",
+            "amount": 1000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "DVFELzJcFKoWwW212wSAHQ1yrUYAGoYG73NiK3fkKog",
+            "symbol": "DVFE",
+            "amount": 42985435.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "Ad3YmebDhzjtJMEo6jnZysnQa1hcgBG2gnvXUGHgQfrk",
+            "symbol": "Ad3Y",
+            "amount": 1754132.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "AqdpnT6XMj45GRMypUsw5xa5j5UwAKkf4etMr8xhLATv",
+            "symbol": "Aqdp",
+            "amount": 400000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "H9JKTSXRFR85TnHjsHReqFYGhkjF6p2WRuTHUXGGY8W1",
+            "symbol": "H9JK",
+            "amount": 10000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "4fwCUiZ8qaddK3WFLXazXRtpYpHc39iYLnEfF7KjmoEy",
+            "symbol": "4fwC",
+            "amount": 100.0,
+            "decimals": 9,
+            "usd_price": 1.8211174528994307e-05,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "AQCq97gywgAvsUVMr1SMYCq1pu541evPEPUcXfG8tWsn",
+            "symbol": "AQCq",
+            "amount": 70000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "GBM7ESpGGmcGWgGQ2JjeeMc38n7u3L4tV5vo6qrry5dy",
+            "symbol": "GBM7",
+            "amount": 25000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "5evN2exivZXJfLaA1KhHfiJKWfwH8znqyH36w1SFz89Y",
+            "symbol": "5evN",
+            "amount": 16.468089,
+            "decimals": 6,
+            "usd_price": 0.00023703030816791436,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "4fdzmFns1pCD63Hx2deXTMi6Kjjw1nnbw6wnKN6GedYk",
+            "symbol": "4fdz",
+            "amount": 100.83838,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "12FTJUsDUvt3S6JrjBPGraAPgkYqdNt2SD4BphAM1bQF",
+            "symbol": "12FT",
+            "amount": 1.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "DiAgBHqYyzQZo5BN1myKLUdfa56V7iMVBSetJ8JynR8V",
+            "symbol": "DiAg",
+            "amount": 2.0,
+            "decimals": 0,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "HHjoYwUp5aU6pnrvN4s2pwEErwXNZKhxKGYjRJMoBjLw",
+            "symbol": "HHjo",
+            "amount": 52.78187,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "9EYTtev2ZzVg9be3qReFP3qAiP66moVhCXfd6NzBpump",
+            "symbol": "9EYT",
+            "amount": 100000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "SJWKUQ8hcSjxizfVGmAB9Rb97znrXFHbRiad2J1pump",
+            "symbol": "SJWK",
+            "amount": 501.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "G91Hm9fDow8ZanaNg9gcwFoXYAGGggsqJUEnD5Ks4ASv",
+            "symbol": "G91H",
+            "amount": 1.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "2qyncyLtknQZ233xDNsqS17AwzY1X26otL3m7zEspump",
+            "symbol": "2qyn",
+            "amount": 911.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "2ntsJEn11rYNPNd1iJjX1SuawYab1jw5NQbByXBKpump",
+            "symbol": "2nts",
+            "amount": 100000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "6KV7CvkJefwRQ4wVK4eA9UmF9yDdxAN791CqWJg4LF6A",
+            "symbol": "6KV7",
+            "amount": 629340504938343.5,
+            "decimals": 2,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "97d2okSHUrhfKetcXxXGCexd4woaeg3fQvTf154PfGPX",
+            "symbol": "97d2",
+            "amount": 100.0,
+            "decimals": 1,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "FPUnPo97dYWJgt6xJYjmzpss72p3wnZLszrwZ9ikURco",
+            "symbol": "FPUn",
+            "amount": 1.0,
+            "decimals": 1,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "3zRFHJU86vTe89wCaF17dju7hjd9J22qeTxdc1eB1iQM",
+            "symbol": "3zRF",
+            "amount": 25145.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "PENGUoVszabDpeaxqdCaGAQgqpZWxjTnPrJLX3gvqs6",
+            "symbol": "PENG",
+            "amount": 10000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "wjDvuFSyFQy2qgwwuPFaFk3FciP4aSmC8uMMtbK1RfT",
+            "symbol": "wjDv",
+            "amount": 5000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "CkL44nneSjZoUPdagft7mQBpqBjpH1AEhbWp33rRnraS",
+            "symbol": "CkL4",
+            "amount": 1000000000.0,
+            "decimals": 2,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "7BhNPiCp1sHhsHi4PvDsCtnHmn4Jg2p6RRFSUtHyp2UT",
+            "symbol": "7BhN",
+            "amount": 2500500.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+            "symbol": "mSoL",
+            "amount": 8.5787e-05,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "9FwBttHVkmTGECS8oveN26RTQYS4pjbyKf4K3C1jJZ7o",
+            "symbol": "9FwB",
+            "amount": 1.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "SRMuApVNdxXokk5GT7XD5cUUgXMBCoAz2LHeuAoKWRt",
+            "symbol": "SRMu",
+            "amount": 5751.235,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "5ezUXJUZHS4ka7XBnqMirBqkhuqMAMuHbG3nvG4pUMp",
+            "symbol": "5ezU",
+            "amount": 8794.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "3oEBc8fPY6UKfVtkL4WXdar9tGrdDsjWCpbo5hGEoiFP",
+            "symbol": "3oEB",
+            "amount": 30000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "HasS4cejDRiDqu7EpzKWkZzT14DMTMSTCGRwFMeedvam",
+            "symbol": "HasS",
+            "amount": 10000000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "FCvFm3SbaHePAxQ9t6MPSbQPL36mfqnTBaHLznkpPmNL",
+            "symbol": "FCvF",
+            "amount": 1000000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "9NBmTViZYGchMSWzGtXbjFmNkU25Q2zVVPx1iwLwRXy2",
+            "symbol": "9NBm",
+            "amount": 9510000.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+            "symbol": "jtoj",
+            "amount": 17000013.898066092,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "6P4yBuWs6XnFf9hwyDsHVoqP4PnKtzKkcLhm4YFTyvWz",
+            "symbol": "6P4y",
+            "amount": 50.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "D7A7iQtrgPKxmFb8Yo2UfquyF9Tabd554tSfQZMUpump",
+            "symbol": "D7A7",
+            "amount": 3.37466,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "8wXtPeU6557ETkp9WHFY1n1EcU6NxDvbAggHGsMYiHsB",
+            "symbol": "8wXt",
+            "amount": 11.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "HS4t4uzKvW57vuRLUw2Pt4UVLT3Yp7XGnLodL6zghcmz",
+            "symbol": "HS4t",
+            "amount": 17926800.0,
+            "decimals": 9,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          },
+          {
+            "mint": "E4s6HszB8hMXL3ZihQdiaUX32N8TKHtLtnpdnZpgUUa2",
+            "symbol": "E4s6",
+            "amount": 5000000.0,
+            "decimals": 6,
+            "usd_price": 0.0,
+            "usd_value": 0.0
+          }
+        ],
+        "holdings_total": 3145
+      },
+      "portfolio": {
+        "total_usd": 673405825.57,
+        "sol": 9300003.432462,
+        "stable_usd": 17797.77,
+        "stable_pct": 0.0,
+        "sol_price_usd": 72.41
+      },
+      "trades_today": 2,
+      "decision": {
+        "trades_today": 2,
+        "actions": [
+          {
+            "kind": "swap",
+            "reason": "stable allocation 0.0% below target 75.0%; de-risk $168351456.39 of SOL into USDC",
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.308330658,
+            "usd_value": 168351456.39328495,
+            "metadata": {
+              "stable_pct": 0.0,
+              "target_stable_pct": 0.75,
+              "mode": "de_risk_to_stable"
+            }
+          }
+        ]
+      },
+      "actions": [
+        {
+          "kind": "swap",
+          "reason": "stable allocation 0.0% below target 75.0%; de-risk $168351456.39 of SOL into USDC",
+          "input_mint": "So11111111111111111111111111111111111111112",
+          "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "amount_in": 2325062.308330658,
+          "usd_value": 168351456.39328495,
+          "metadata": {
+            "stable_pct": 0.0,
+            "target_stable_pct": 0.75,
+            "mode": "de_risk_to_stable"
+          }
+        }
+      ],
+      "executed": [
+        {
+          "status": "filled(simulated)",
+          "action": {
+            "kind": "swap",
+            "reason": "stable allocation 0.0% below target 75.0%; de-risk $168351456.39 of SOL into USDC",
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.308330658,
+            "usd_value": 168351456.39328495,
+            "metadata": {
+              "stable_pct": 0.0,
+              "target_stable_pct": 0.75,
+              "mode": "de_risk_to_stable"
+            }
+          },
+          "quote": {
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.308330658,
+            "amount_out": 21367040.713994,
+            "price_usd_in": 72.40728809291889,
+            "price_usd_out": 1.0,
+            "price_impact_pct": 87.31507667154197,
+            "route_summary": "Raydium",
+            "source": "jupiter"
+          },
+          "trade": {
+            "ts": "2026-12-02T19:13:37+00:00",
+            "input_mint": "So11111111111111111111111111111111111111112",
+            "output_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "amount_in": 2325062.308330658,
+            "amount_out": 21367040.713994,
+            "usd_in": 168351456.39328495,
+            "usd_out": 21367040.713994,
+            "quote_source": "jupiter",
+            "price_impact_pct": 87.31507667154197,
+            "route": "Raydium"
+          }
+        }
+      ],
+      "resulting_state": {
+        "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "sol": 2324816.521508,
+        "sol_lamports": 2324816521508425,
+        "sol_price_usd": 72.41,
+        "stables": {
+          "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 64102875.282986
+        },
+        "stable_usd": 64102875.28,
+        "total_usd": 232436534.92,
+        "trades": 3
+      }
+    }
+  ],
+  "holdings": [
+    {
+      "ts": "2026-12-02T19:13:30+00:00",
+      "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+      "sol_lamports": 9300003432462337,
+      "sol_price_usd": 72.4238330366567,
+      "holdings_total": 3145,
+      "tokens": [
+        {
+          "mint": "HAHvgEWhVyxqNukxJHaAyZYRzmeeegwvgQ3o61GFpump",
+          "symbol": "HAHv",
+          "amount": 750000000.0,
+          "decimals": 6,
+          "usd_price": 2.1676824597099923e-05,
+          "usd_value": 16257.618447824942
+        },
+        {
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "symbol": "USDC",
+          "amount": 1190.48617,
+          "decimals": 6,
+          "usd_price": 1.0,
+          "usd_value": 1190.48617
+        },
+        {
+          "mint": "FYZzdcmPXC4JSSS6iwCbZbViSPBf5TBxsugWo9supump",
+          "symbol": "FYZz",
+          "amount": 117295024.599407,
+          "decimals": 6,
+          "usd_price": 2.9801580343814785e-06,
+          "usd_value": 349.55770995289595
+        },
+        {
+          "mint": "8aVPsJpyPBpi5ZpBCygGbBAk8JRaEiYHL9eMqkCqpump",
+          "symbol": "8aVP",
+          "amount": 26499.076838,
+          "decimals": 6,
+          "usd_price": 3.361432517819794e-06,
+          "usd_value": 0.08907485857545852
+        },
+        {
+          "mint": "5xmnJLPMAgHSpLDR5GMuBWokw7yNdBCHBsV8ooAxpump",
+          "symbol": "5xmn",
+          "amount": 13984.0,
+          "decimals": 6,
+          "usd_price": 1.1854732083500397e-06,
+          "usd_value": 0.016577657345566956
+        },
+        {
+          "mint": "5evN2exivZXJfLaA1KhHfiJKWfwH8znqyH36w1SFz89Y",
+          "symbol": "5evN",
+          "amount": 16.468089,
+          "decimals": 6,
+          "usd_price": 0.00023703030816791436,
+          "usd_value": 0.0039034362106066403
+        },
+        {
+          "mint": "4fwCUiZ8qaddK3WFLXazXRtpYpHc39iYLnEfF7KjmoEy",
+          "symbol": "4fwC",
+          "amount": 100.0,
+          "decimals": 9,
+          "usd_price": 1.8211174528994307e-05,
+          "usd_value": 0.0018211174528994308
+        },
+        {
+          "mint": "CHWqgrCM9BsRM6Mhd75sHbUsSNFNW8azTyjjqNLfK3Ue",
+          "symbol": "CHWq",
+          "amount": 1253551151.8525,
+          "decimals": 4,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "mGdZhfuFWbhwNH88WuyeTDqMhaoh361QJZXHZsbpump",
+          "symbol": "mGdZ",
+          "amount": 69.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "Aa5zG4HshyhcPKpuRdpaQjjYcFh3zjqP6cwwZLJWgkGk",
+          "symbol": "Aa5z",
+          "amount": 1.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "38vyLiaich8GD5WQ12VazbLd56ofwhscbbo6FhMLpump",
+          "symbol": "38vy",
+          "amount": 1.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "36Z9Zfda8RSgcBoKa325VjPZLNH8AGUSBX6WPUAnwZLu",
+          "symbol": "36Z9",
+          "amount": 1.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "H2Ge6JA7acFJGH2ECwTLazWtAMYy4xwqY9LC71HXpump",
+          "symbol": "H2Ge",
+          "amount": 1000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "DVFELzJcFKoWwW212wSAHQ1yrUYAGoYG73NiK3fkKog",
+          "symbol": "DVFE",
+          "amount": 42985435.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "Ad3YmebDhzjtJMEo6jnZysnQa1hcgBG2gnvXUGHgQfrk",
+          "symbol": "Ad3Y",
+          "amount": 1754132.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "AqdpnT6XMj45GRMypUsw5xa5j5UwAKkf4etMr8xhLATv",
+          "symbol": "Aqdp",
+          "amount": 400000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "H9JKTSXRFR85TnHjsHReqFYGhkjF6p2WRuTHUXGGY8W1",
+          "symbol": "H9JK",
+          "amount": 10000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "AQCq97gywgAvsUVMr1SMYCq1pu541evPEPUcXfG8tWsn",
+          "symbol": "AQCq",
+          "amount": 70000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "GBM7ESpGGmcGWgGQ2JjeeMc38n7u3L4tV5vo6qrry5dy",
+          "symbol": "GBM7",
+          "amount": 25000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "4fdzmFns1pCD63Hx2deXTMi6Kjjw1nnbw6wnKN6GedYk",
+          "symbol": "4fdz",
+          "amount": 100.83838,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "12FTJUsDUvt3S6JrjBPGraAPgkYqdNt2SD4BphAM1bQF",
+          "symbol": "12FT",
+          "amount": 1.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "DiAgBHqYyzQZo5BN1myKLUdfa56V7iMVBSetJ8JynR8V",
+          "symbol": "DiAg",
+          "amount": 2.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "HHjoYwUp5aU6pnrvN4s2pwEErwXNZKhxKGYjRJMoBjLw",
+          "symbol": "HHjo",
+          "amount": 52.78187,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "9EYTtev2ZzVg9be3qReFP3qAiP66moVhCXfd6NzBpump",
+          "symbol": "9EYT",
+          "amount": 100000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "SJWKUQ8hcSjxizfVGmAB9Rb97znrXFHbRiad2J1pump",
+          "symbol": "SJWK",
+          "amount": 501.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "G91Hm9fDow8ZanaNg9gcwFoXYAGGggsqJUEnD5Ks4ASv",
+          "symbol": "G91H",
+          "amount": 1.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "2qyncyLtknQZ233xDNsqS17AwzY1X26otL3m7zEspump",
+          "symbol": "2qyn",
+          "amount": 911.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "2ntsJEn11rYNPNd1iJjX1SuawYab1jw5NQbByXBKpump",
+          "symbol": "2nts",
+          "amount": 100000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "6KV7CvkJefwRQ4wVK4eA9UmF9yDdxAN791CqWJg4LF6A",
+          "symbol": "6KV7",
+          "amount": 629340504938343.5,
+          "decimals": 2,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "97d2okSHUrhfKetcXxXGCexd4woaeg3fQvTf154PfGPX",
+          "symbol": "97d2",
+          "amount": 100.0,
+          "decimals": 1,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "FPUnPo97dYWJgt6xJYjmzpss72p3wnZLszrwZ9ikURco",
+          "symbol": "FPUn",
+          "amount": 1.0,
+          "decimals": 1,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "3zRFHJU86vTe89wCaF17dju7hjd9J22qeTxdc1eB1iQM",
+          "symbol": "3zRF",
+          "amount": 25145.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "PENGUoVszabDpeaxqdCaGAQgqpZWxjTnPrJLX3gvqs6",
+          "symbol": "PENG",
+          "amount": 10000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "wjDvuFSyFQy2qgwwuPFaFk3FciP4aSmC8uMMtbK1RfT",
+          "symbol": "wjDv",
+          "amount": 5000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "CkL44nneSjZoUPdagft7mQBpqBjpH1AEhbWp33rRnraS",
+          "symbol": "CkL4",
+          "amount": 1000000000.0,
+          "decimals": 2,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "7BhNPiCp1sHhsHi4PvDsCtnHmn4Jg2p6RRFSUtHyp2UT",
+          "symbol": "7BhN",
+          "amount": 2500500.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+          "symbol": "mSoL",
+          "amount": 8.5787e-05,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "9FwBttHVkmTGECS8oveN26RTQYS4pjbyKf4K3C1jJZ7o",
+          "symbol": "9FwB",
+          "amount": 1.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "SRMuApVNdxXokk5GT7XD5cUUgXMBCoAz2LHeuAoKWRt",
+          "symbol": "SRMu",
+          "amount": 5751.235,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "5ezUXJUZHS4ka7XBnqMirBqkhuqMAMuHbG3nvG4pUMp",
+          "symbol": "5ezU",
+          "amount": 8794.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "3oEBc8fPY6UKfVtkL4WXdar9tGrdDsjWCpbo5hGEoiFP",
+          "symbol": "3oEB",
+          "amount": 30000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "HasS4cejDRiDqu7EpzKWkZzT14DMTMSTCGRwFMeedvam",
+          "symbol": "HasS",
+          "amount": 10000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "FCvFm3SbaHePAxQ9t6MPSbQPL36mfqnTBaHLznkpPmNL",
+          "symbol": "FCvF",
+          "amount": 1000000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "9NBmTViZYGchMSWzGtXbjFmNkU25Q2zVVPx1iwLwRXy2",
+          "symbol": "9NBm",
+          "amount": 9510000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+          "symbol": "jtoj",
+          "amount": 17000013.898066092,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "6P4yBuWs6XnFf9hwyDsHVoqP4PnKtzKkcLhm4YFTyvWz",
+          "symbol": "6P4y",
+          "amount": 50.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "D7A7iQtrgPKxmFb8Yo2UfquyF9Tabd554tSfQZMUpump",
+          "symbol": "D7A7",
+          "amount": 3.37466,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "8wXtPeU6557ETkp9WHFY1n1EcU6NxDvbAggHGsMYiHsB",
+          "symbol": "8wXt",
+          "amount": 11.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "HS4t4uzKvW57vuRLUw2Pt4UVLT3Yp7XGnLodL6zghcmz",
+          "symbol": "HS4t",
+          "amount": 17926800.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "E4s6HszB8hMXL3ZihQdiaUX32N8TKHtLtnpdnZpgUUa2",
+          "symbol": "E4s6",
+          "amount": 5000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-02T19:13:33+00:00",
+      "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+      "sol_lamports": 9300003432462337,
+      "sol_price_usd": 72.40728809291889,
+      "holdings_total": 3145,
+      "tokens": [
+        {
+          "mint": "HAHvgEWhVyxqNukxJHaAyZYRzmeeegwvgQ3o61GFpump",
+          "symbol": "HAHv",
+          "amount": 750000000.0,
+          "decimals": 6,
+          "usd_price": 2.1676824597099923e-05,
+          "usd_value": 16257.618447824942
+        },
+        {
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "symbol": "USDC",
+          "amount": 1190.48617,
+          "decimals": 6,
+          "usd_price": 1.0,
+          "usd_value": 1190.48617
+        },
+        {
+          "mint": "FYZzdcmPXC4JSSS6iwCbZbViSPBf5TBxsugWo9supump",
+          "symbol": "FYZz",
+          "amount": 117295024.599407,
+          "decimals": 6,
+          "usd_price": 2.9801580343814785e-06,
+          "usd_value": 349.55770995289595
+        },
+        {
+          "mint": "8aVPsJpyPBpi5ZpBCygGbBAk8JRaEiYHL9eMqkCqpump",
+          "symbol": "8aVP",
+          "amount": 26499.076838,
+          "decimals": 6,
+          "usd_price": 3.361432517819794e-06,
+          "usd_value": 0.08907485857545852
+        },
+        {
+          "mint": "5xmnJLPMAgHSpLDR5GMuBWokw7yNdBCHBsV8ooAxpump",
+          "symbol": "5xmn",
+          "amount": 13984.0,
+          "decimals": 6,
+          "usd_price": 1.1854732083500397e-06,
+          "usd_value": 0.016577657345566956
+        },
+        {
+          "mint": "5evN2exivZXJfLaA1KhHfiJKWfwH8znqyH36w1SFz89Y",
+          "symbol": "5evN",
+          "amount": 16.468089,
+          "decimals": 6,
+          "usd_price": 0.00023703030816791436,
+          "usd_value": 0.0039034362106066403
+        },
+        {
+          "mint": "4fwCUiZ8qaddK3WFLXazXRtpYpHc39iYLnEfF7KjmoEy",
+          "symbol": "4fwC",
+          "amount": 100.0,
+          "decimals": 9,
+          "usd_price": 1.8211174528994307e-05,
+          "usd_value": 0.0018211174528994308
+        },
+        {
+          "mint": "CHWqgrCM9BsRM6Mhd75sHbUsSNFNW8azTyjjqNLfK3Ue",
+          "symbol": "CHWq",
+          "amount": 1253551151.8525,
+          "decimals": 4,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "mGdZhfuFWbhwNH88WuyeTDqMhaoh361QJZXHZsbpump",
+          "symbol": "mGdZ",
+          "amount": 69.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "Aa5zG4HshyhcPKpuRdpaQjjYcFh3zjqP6cwwZLJWgkGk",
+          "symbol": "Aa5z",
+          "amount": 1.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "38vyLiaich8GD5WQ12VazbLd56ofwhscbbo6FhMLpump",
+          "symbol": "38vy",
+          "amount": 1.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "36Z9Zfda8RSgcBoKa325VjPZLNH8AGUSBX6WPUAnwZLu",
+          "symbol": "36Z9",
+          "amount": 1.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "H2Ge6JA7acFJGH2ECwTLazWtAMYy4xwqY9LC71HXpump",
+          "symbol": "H2Ge",
+          "amount": 1000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "DVFELzJcFKoWwW212wSAHQ1yrUYAGoYG73NiK3fkKog",
+          "symbol": "DVFE",
+          "amount": 42985435.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "Ad3YmebDhzjtJMEo6jnZysnQa1hcgBG2gnvXUGHgQfrk",
+          "symbol": "Ad3Y",
+          "amount": 1754132.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "AqdpnT6XMj45GRMypUsw5xa5j5UwAKkf4etMr8xhLATv",
+          "symbol": "Aqdp",
+          "amount": 400000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "H9JKTSXRFR85TnHjsHReqFYGhkjF6p2WRuTHUXGGY8W1",
+          "symbol": "H9JK",
+          "amount": 10000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "AQCq97gywgAvsUVMr1SMYCq1pu541evPEPUcXfG8tWsn",
+          "symbol": "AQCq",
+          "amount": 70000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "GBM7ESpGGmcGWgGQ2JjeeMc38n7u3L4tV5vo6qrry5dy",
+          "symbol": "GBM7",
+          "amount": 25000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "4fdzmFns1pCD63Hx2deXTMi6Kjjw1nnbw6wnKN6GedYk",
+          "symbol": "4fdz",
+          "amount": 100.83838,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "12FTJUsDUvt3S6JrjBPGraAPgkYqdNt2SD4BphAM1bQF",
+          "symbol": "12FT",
+          "amount": 1.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "DiAgBHqYyzQZo5BN1myKLUdfa56V7iMVBSetJ8JynR8V",
+          "symbol": "DiAg",
+          "amount": 2.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "HHjoYwUp5aU6pnrvN4s2pwEErwXNZKhxKGYjRJMoBjLw",
+          "symbol": "HHjo",
+          "amount": 52.78187,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "9EYTtev2ZzVg9be3qReFP3qAiP66moVhCXfd6NzBpump",
+          "symbol": "9EYT",
+          "amount": 100000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "SJWKUQ8hcSjxizfVGmAB9Rb97znrXFHbRiad2J1pump",
+          "symbol": "SJWK",
+          "amount": 501.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "G91Hm9fDow8ZanaNg9gcwFoXYAGGggsqJUEnD5Ks4ASv",
+          "symbol": "G91H",
+          "amount": 1.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "2qyncyLtknQZ233xDNsqS17AwzY1X26otL3m7zEspump",
+          "symbol": "2qyn",
+          "amount": 911.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "2ntsJEn11rYNPNd1iJjX1SuawYab1jw5NQbByXBKpump",
+          "symbol": "2nts",
+          "amount": 100000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "6KV7CvkJefwRQ4wVK4eA9UmF9yDdxAN791CqWJg4LF6A",
+          "symbol": "6KV7",
+          "amount": 629340504938343.5,
+          "decimals": 2,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "97d2okSHUrhfKetcXxXGCexd4woaeg3fQvTf154PfGPX",
+          "symbol": "97d2",
+          "amount": 100.0,
+          "decimals": 1,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "FPUnPo97dYWJgt6xJYjmzpss72p3wnZLszrwZ9ikURco",
+          "symbol": "FPUn",
+          "amount": 1.0,
+          "decimals": 1,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "3zRFHJU86vTe89wCaF17dju7hjd9J22qeTxdc1eB1iQM",
+          "symbol": "3zRF",
+          "amount": 25145.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "PENGUoVszabDpeaxqdCaGAQgqpZWxjTnPrJLX3gvqs6",
+          "symbol": "PENG",
+          "amount": 10000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "wjDvuFSyFQy2qgwwuPFaFk3FciP4aSmC8uMMtbK1RfT",
+          "symbol": "wjDv",
+          "amount": 5000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "CkL44nneSjZoUPdagft7mQBpqBjpH1AEhbWp33rRnraS",
+          "symbol": "CkL4",
+          "amount": 1000000000.0,
+          "decimals": 2,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "7BhNPiCp1sHhsHi4PvDsCtnHmn4Jg2p6RRFSUtHyp2UT",
+          "symbol": "7BhN",
+          "amount": 2500500.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+          "symbol": "mSoL",
+          "amount": 8.5787e-05,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "9FwBttHVkmTGECS8oveN26RTQYS4pjbyKf4K3C1jJZ7o",
+          "symbol": "9FwB",
+          "amount": 1.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "SRMuApVNdxXokk5GT7XD5cUUgXMBCoAz2LHeuAoKWRt",
+          "symbol": "SRMu",
+          "amount": 5751.235,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "5ezUXJUZHS4ka7XBnqMirBqkhuqMAMuHbG3nvG4pUMp",
+          "symbol": "5ezU",
+          "amount": 8794.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "3oEBc8fPY6UKfVtkL4WXdar9tGrdDsjWCpbo5hGEoiFP",
+          "symbol": "3oEB",
+          "amount": 30000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "HasS4cejDRiDqu7EpzKWkZzT14DMTMSTCGRwFMeedvam",
+          "symbol": "HasS",
+          "amount": 10000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "FCvFm3SbaHePAxQ9t6MPSbQPL36mfqnTBaHLznkpPmNL",
+          "symbol": "FCvF",
+          "amount": 1000000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "9NBmTViZYGchMSWzGtXbjFmNkU25Q2zVVPx1iwLwRXy2",
+          "symbol": "9NBm",
+          "amount": 9510000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+          "symbol": "jtoj",
+          "amount": 17000013.898066092,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "6P4yBuWs6XnFf9hwyDsHVoqP4PnKtzKkcLhm4YFTyvWz",
+          "symbol": "6P4y",
+          "amount": 50.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "D7A7iQtrgPKxmFb8Yo2UfquyF9Tabd554tSfQZMUpump",
+          "symbol": "D7A7",
+          "amount": 3.37466,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "8wXtPeU6557ETkp9WHFY1n1EcU6NxDvbAggHGsMYiHsB",
+          "symbol": "8wXt",
+          "amount": 11.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "HS4t4uzKvW57vuRLUw2Pt4UVLT3Yp7XGnLodL6zghcmz",
+          "symbol": "HS4t",
+          "amount": 17926800.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "E4s6HszB8hMXL3ZihQdiaUX32N8TKHtLtnpdnZpgUUa2",
+          "symbol": "E4s6",
+          "amount": 5000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-02T19:13:36+00:00",
+      "wallet": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+      "sol_lamports": 9300003432462337,
+      "sol_price_usd": 72.40728809291889,
+      "holdings_total": 3145,
+      "tokens": [
+        {
+          "mint": "HAHvgEWhVyxqNukxJHaAyZYRzmeeegwvgQ3o61GFpump",
+          "symbol": "HAHv",
+          "amount": 750000000.0,
+          "decimals": 6,
+          "usd_price": 2.1676824597099923e-05,
+          "usd_value": 16257.618447824942
+        },
+        {
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "symbol": "USDC",
+          "amount": 1190.48617,
+          "decimals": 6,
+          "usd_price": 1.0,
+          "usd_value": 1190.48617
+        },
+        {
+          "mint": "FYZzdcmPXC4JSSS6iwCbZbViSPBf5TBxsugWo9supump",
+          "symbol": "FYZz",
+          "amount": 117295024.599407,
+          "decimals": 6,
+          "usd_price": 2.9801580343814785e-06,
+          "usd_value": 349.55770995289595
+        },
+        {
+          "mint": "8aVPsJpyPBpi5ZpBCygGbBAk8JRaEiYHL9eMqkCqpump",
+          "symbol": "8aVP",
+          "amount": 26499.076838,
+          "decimals": 6,
+          "usd_price": 3.361432517819794e-06,
+          "usd_value": 0.08907485857545852
+        },
+        {
+          "mint": "5xmnJLPMAgHSpLDR5GMuBWokw7yNdBCHBsV8ooAxpump",
+          "symbol": "5xmn",
+          "amount": 13984.0,
+          "decimals": 6,
+          "usd_price": 1.1854732083500397e-06,
+          "usd_value": 0.016577657345566956
+        },
+        {
+          "mint": "5evN2exivZXJfLaA1KhHfiJKWfwH8znqyH36w1SFz89Y",
+          "symbol": "5evN",
+          "amount": 16.468089,
+          "decimals": 6,
+          "usd_price": 0.00023703030816791436,
+          "usd_value": 0.0039034362106066403
+        },
+        {
+          "mint": "4fwCUiZ8qaddK3WFLXazXRtpYpHc39iYLnEfF7KjmoEy",
+          "symbol": "4fwC",
+          "amount": 100.0,
+          "decimals": 9,
+          "usd_price": 1.8211174528994307e-05,
+          "usd_value": 0.0018211174528994308
+        },
+        {
+          "mint": "CHWqgrCM9BsRM6Mhd75sHbUsSNFNW8azTyjjqNLfK3Ue",
+          "symbol": "CHWq",
+          "amount": 1253551151.8525,
+          "decimals": 4,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "mGdZhfuFWbhwNH88WuyeTDqMhaoh361QJZXHZsbpump",
+          "symbol": "mGdZ",
+          "amount": 69.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "Aa5zG4HshyhcPKpuRdpaQjjYcFh3zjqP6cwwZLJWgkGk",
+          "symbol": "Aa5z",
+          "amount": 1.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "38vyLiaich8GD5WQ12VazbLd56ofwhscbbo6FhMLpump",
+          "symbol": "38vy",
+          "amount": 1.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "36Z9Zfda8RSgcBoKa325VjPZLNH8AGUSBX6WPUAnwZLu",
+          "symbol": "36Z9",
+          "amount": 1.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "H2Ge6JA7acFJGH2ECwTLazWtAMYy4xwqY9LC71HXpump",
+          "symbol": "H2Ge",
+          "amount": 1000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "DVFELzJcFKoWwW212wSAHQ1yrUYAGoYG73NiK3fkKog",
+          "symbol": "DVFE",
+          "amount": 42985435.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "Ad3YmebDhzjtJMEo6jnZysnQa1hcgBG2gnvXUGHgQfrk",
+          "symbol": "Ad3Y",
+          "amount": 1754132.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "AqdpnT6XMj45GRMypUsw5xa5j5UwAKkf4etMr8xhLATv",
+          "symbol": "Aqdp",
+          "amount": 400000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "H9JKTSXRFR85TnHjsHReqFYGhkjF6p2WRuTHUXGGY8W1",
+          "symbol": "H9JK",
+          "amount": 10000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "AQCq97gywgAvsUVMr1SMYCq1pu541evPEPUcXfG8tWsn",
+          "symbol": "AQCq",
+          "amount": 70000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "GBM7ESpGGmcGWgGQ2JjeeMc38n7u3L4tV5vo6qrry5dy",
+          "symbol": "GBM7",
+          "amount": 25000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "4fdzmFns1pCD63Hx2deXTMi6Kjjw1nnbw6wnKN6GedYk",
+          "symbol": "4fdz",
+          "amount": 100.83838,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "12FTJUsDUvt3S6JrjBPGraAPgkYqdNt2SD4BphAM1bQF",
+          "symbol": "12FT",
+          "amount": 1.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "DiAgBHqYyzQZo5BN1myKLUdfa56V7iMVBSetJ8JynR8V",
+          "symbol": "DiAg",
+          "amount": 2.0,
+          "decimals": 0,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "HHjoYwUp5aU6pnrvN4s2pwEErwXNZKhxKGYjRJMoBjLw",
+          "symbol": "HHjo",
+          "amount": 52.78187,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "9EYTtev2ZzVg9be3qReFP3qAiP66moVhCXfd6NzBpump",
+          "symbol": "9EYT",
+          "amount": 100000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "SJWKUQ8hcSjxizfVGmAB9Rb97znrXFHbRiad2J1pump",
+          "symbol": "SJWK",
+          "amount": 501.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "G91Hm9fDow8ZanaNg9gcwFoXYAGGggsqJUEnD5Ks4ASv",
+          "symbol": "G91H",
+          "amount": 1.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "2qyncyLtknQZ233xDNsqS17AwzY1X26otL3m7zEspump",
+          "symbol": "2qyn",
+          "amount": 911.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "2ntsJEn11rYNPNd1iJjX1SuawYab1jw5NQbByXBKpump",
+          "symbol": "2nts",
+          "amount": 100000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "6KV7CvkJefwRQ4wVK4eA9UmF9yDdxAN791CqWJg4LF6A",
+          "symbol": "6KV7",
+          "amount": 629340504938343.5,
+          "decimals": 2,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "97d2okSHUrhfKetcXxXGCexd4woaeg3fQvTf154PfGPX",
+          "symbol": "97d2",
+          "amount": 100.0,
+          "decimals": 1,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "FPUnPo97dYWJgt6xJYjmzpss72p3wnZLszrwZ9ikURco",
+          "symbol": "FPUn",
+          "amount": 1.0,
+          "decimals": 1,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "3zRFHJU86vTe89wCaF17dju7hjd9J22qeTxdc1eB1iQM",
+          "symbol": "3zRF",
+          "amount": 25145.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "PENGUoVszabDpeaxqdCaGAQgqpZWxjTnPrJLX3gvqs6",
+          "symbol": "PENG",
+          "amount": 10000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "wjDvuFSyFQy2qgwwuPFaFk3FciP4aSmC8uMMtbK1RfT",
+          "symbol": "wjDv",
+          "amount": 5000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "CkL44nneSjZoUPdagft7mQBpqBjpH1AEhbWp33rRnraS",
+          "symbol": "CkL4",
+          "amount": 1000000000.0,
+          "decimals": 2,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "7BhNPiCp1sHhsHi4PvDsCtnHmn4Jg2p6RRFSUtHyp2UT",
+          "symbol": "7BhN",
+          "amount": 2500500.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+          "symbol": "mSoL",
+          "amount": 8.5787e-05,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "9FwBttHVkmTGECS8oveN26RTQYS4pjbyKf4K3C1jJZ7o",
+          "symbol": "9FwB",
+          "amount": 1.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "SRMuApVNdxXokk5GT7XD5cUUgXMBCoAz2LHeuAoKWRt",
+          "symbol": "SRMu",
+          "amount": 5751.235,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "5ezUXJUZHS4ka7XBnqMirBqkhuqMAMuHbG3nvG4pUMp",
+          "symbol": "5ezU",
+          "amount": 8794.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "3oEBc8fPY6UKfVtkL4WXdar9tGrdDsjWCpbo5hGEoiFP",
+          "symbol": "3oEB",
+          "amount": 30000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "HasS4cejDRiDqu7EpzKWkZzT14DMTMSTCGRwFMeedvam",
+          "symbol": "HasS",
+          "amount": 10000000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "FCvFm3SbaHePAxQ9t6MPSbQPL36mfqnTBaHLznkpPmNL",
+          "symbol": "FCvF",
+          "amount": 1000000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "9NBmTViZYGchMSWzGtXbjFmNkU25Q2zVVPx1iwLwRXy2",
+          "symbol": "9NBm",
+          "amount": 9510000.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+          "symbol": "jtoj",
+          "amount": 17000013.898066092,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "6P4yBuWs6XnFf9hwyDsHVoqP4PnKtzKkcLhm4YFTyvWz",
+          "symbol": "6P4y",
+          "amount": 50.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "D7A7iQtrgPKxmFb8Yo2UfquyF9Tabd554tSfQZMUpump",
+          "symbol": "D7A7",
+          "amount": 3.37466,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "8wXtPeU6557ETkp9WHFY1n1EcU6NxDvbAggHGsMYiHsB",
+          "symbol": "8wXt",
+          "amount": 11.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "HS4t4uzKvW57vuRLUw2Pt4UVLT3Yp7XGnLodL6zghcmz",
+          "symbol": "HS4t",
+          "amount": 17926800.0,
+          "decimals": 9,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        },
+        {
+          "mint": "E4s6HszB8hMXL3ZihQdiaUX32N8TKHtLtnpdnZpgUUa2",
+          "symbol": "E4s6",
+          "amount": 5000000.0,
+          "decimals": 6,
+          "usd_price": 0.0,
+          "usd_value": 0.0
+        }
+      ]
+    }
+  ]
+}

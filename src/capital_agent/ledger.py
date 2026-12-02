@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 
 from .config import Config, STABLE_MINTS, USDC_MINT, USDT_MINT, WSOL_MINT
 from .models import Portfolio, TokenBalance, TradeQuote, utcnow_iso
+from .portfolio import summarize_tokens
 
 DECIMALS = {WSOL_MINT: 9, USDC_MINT: 6, USDT_MINT: 6}
 SYMBOLS = {WSOL_MINT: "SOL", **{m: s for m, s in STABLE_MINTS.items()}}
@@ -47,6 +48,7 @@ class Ledger:
     sol_price_usd: float = 150.0
     trades: list[Trade] = field(default_factory=list)
     decisions: list[dict] = field(default_factory=list)
+    holdings: list[dict] = field(default_factory=list)  # on-chain snapshots
 
     # ---- persistence --------------------------------------------------------
 
@@ -62,6 +64,7 @@ class Ledger:
                 sol_price_usd=float(data.get("sol_price_usd", config.fallback_sol_price)),
                 trades=[Trade.from_dict(t) for t in data.get("trades", [])],
                 decisions=data.get("decisions", []),
+                holdings=data.get("holdings", []),
             )
             return ledger
         return cls(
@@ -80,6 +83,7 @@ class Ledger:
             "sol_price_usd": self.sol_price_usd,
             "trades": [t.to_dict() for t in self.trades],
             "decisions": self.decisions[-500:],  # cap log size
+            "holdings": self.holdings[-500:],
         }
         tmp = path + ".tmp"
         with open(tmp, "w") as f:
@@ -124,6 +128,48 @@ class Ledger:
         entry = dict(entry)
         entry.setdefault("ts", utcnow_iso())
         self.decisions.append(entry)
+
+    def record_holdings(self, snapshot: dict) -> None:
+        """Append an on-chain holdings snapshot (from PortfolioTracker).
+
+        Keeps the top holdings by USD value plus all stablecoin mints;
+        `holdings_total` records how many token accounts were seen on-chain.
+        """
+        tokens, total = summarize_tokens(snapshot.get("tokens", []))
+        self.holdings.append(
+            {
+                "ts": utcnow_iso(),
+                "wallet": snapshot.get("wallet"),
+                "sol_lamports": snapshot.get("sol_lamports", 0),
+                "sol_price_usd": snapshot.get("sol_price_usd", 0.0),
+                "holdings_total": total,
+                "tokens": tokens,
+            }
+        )
+
+    def is_fresh(self) -> bool:
+        """True when the paper wallet has never traded or been adopted."""
+        return (
+            self.wallet == "paper-wallet"
+            and not self.trades
+            and not self.decisions
+        )
+
+    def adopt_holdings(self, snapshot: dict) -> None:
+        """Seed paper balances from an observed on-chain snapshot.
+
+        Used on the first --watch cycle so simulated fills settle against a
+        paper wallet that mirrors the watched address (SOL + known stables).
+        """
+        self.wallet = snapshot.get("wallet") or self.wallet
+        self.sol = snapshot.get("sol_lamports", 0) / 1e9
+        self.stables = {
+            t["mint"]: float(t["amount"])
+            for t in snapshot.get("tokens", [])
+            if t.get("mint") in STABLE_MINT_SET and float(t.get("amount", 0)) > 0
+        }
+        if snapshot.get("sol_price_usd"):
+            self.sol_price_usd = float(snapshot["sol_price_usd"])
 
     def apply_quote(self, quote: TradeQuote) -> Trade:
         """Apply a simulated fill at quoted amounts and record the trade."""

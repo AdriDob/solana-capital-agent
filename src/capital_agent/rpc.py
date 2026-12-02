@@ -43,6 +43,10 @@ class SolanaRPC:
             raise SolanaRPCError(f"RPC {method} error: {data['error']}")
         return data["result"]
 
+    def call(self, method: str, params: list) -> dict:
+        """Public read-only JSON-RPC call (used by portfolio tracker too)."""
+        return self._call(method, params)
+
     def get_balance(self, wallet: str) -> int:
         result = self._call("getBalance", [wallet])
         return int(result["value"])
@@ -84,8 +88,12 @@ class SolanaRPC:
             )
         return accounts
 
-    def get_sol_price_usd(self, sol_amount: float) -> float:
-        """Estimate SOL/USD via the Jupiter price API; falls back to config."""
+    def get_sol_price_usd(self, sol_amount: float) -> float | None:
+        """Estimate SOL/USD via the Jupiter price API.
+
+        Returns None when the price API is unreachable so callers can keep
+        the last known good price instead of stamping the fallback.
+        """
         if sol_amount <= 0:
             return self.config.fallback_sol_price
         try:
@@ -101,12 +109,12 @@ class SolanaRPC:
                 return price
         except (requests.RequestException, KeyError, ValueError, TypeError):
             pass
-        return self.config.fallback_sol_price
+        return None
 
     def fetch_portfolio(self, wallet: str) -> Portfolio:
         lamports = self.get_balance(wallet)
         sol = lamports / LAMPORTS_PER_SOL
-        sol_price = self.get_sol_price_usd(sol)
+        sol_price = self.get_sol_price_usd(sol) or self.config.fallback_sol_price
         tokens = []
         for t in self.get_token_accounts(wallet):
             # Stablecoins are treated as $1 for portfolio math.

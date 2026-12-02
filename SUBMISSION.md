@@ -26,8 +26,9 @@ Make sure the repo is **public** — judges need to read the code.
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
-pytest -q                                        # expect: 18 passed
+pytest -q                                        # expect: 30 passed
 capital-agent --reset --cycles 3 --interval 5    # live demo
+capital-agent --watch <SOLANA_ADDR> --cycles 3   # real on-chain read-only
 capital-agent --report                           # ledger summary
 ```
 
@@ -47,12 +48,16 @@ capital-agent --report                           # ledger summary
 
      > An autonomous capital-management agent for Solana. It runs a
      > transparent treasury policy — stablecoin-first allocation with a
-     > bounded SOL accumulator — observes real on-chain state over public
-     > RPC, fetches live Jupiter swap quotes, enforces risk limits (per-trade
+     > bounded SOL accumulator — observes real on-chain state (SOL + all
+     > SPL token accounts) over public RPC, fetches live Jupiter swap quotes, enforces risk limits (per-trade
      > cap, daily trade cap, gas reserve), and settles simulated fills into
-     > an auditable paper-trading ledger with a full JSON decision log.
+     > an auditable paper-trading ledger with a full JSON decision journal
+     > (observed state → decision → real Jupiter quote → simulated fill →
+     > resulting state). `--watch` tracks any Solana address read-only and
+     > records holdings snapshots each cycle.
      > Simulated-first by design: it never signs transactions or asks for
-     > keys. 18 passing tests cover the strategy engine and agent loop.
+     > keys. 30 passing tests cover the strategy engine, agent loop,
+     > portfolio parsing, and the decision journal.
 
 4. For **payout**, the form will ask you to connect a **Solana wallet**
    (Phantom/Solflare — the standard Superteam Earn flow). This is only for
@@ -63,8 +68,10 @@ capital-agent --report                           # ledger summary
 
 - `README.md` — architecture diagram, module table, full config reference
 - `src/capital_agent/` — clean, typed, documented Python package
-- `tests/` — 18 passing tests (`pytest -q`)
+- `tests/` — 30 passing tests (`pytest -q`)
 - `DEMO.md` — exact commands + expected output for a reproducible demo
+- `DEMO_RUN.md` + `state/demo_ledger.json` — a real run against a live exchange
+  hot wallet: real balances, real prices, real Jupiter quotes, full journal
 - `state/ledger.json` — generated when you run it; demonstrates the audit trail
 
 ## Notes

@@ -34,7 +34,7 @@ class Config:
     )
     jupiter_quote_url: str = field(
         default_factory=lambda: os.environ.get(
-            "JUPITER_QUOTE_URL", "https://quote-api.jup.ag/v6/quote"
+            "JUPITER_QUOTE_URL", "https://api.jup.ag/swap/v1/quote"
         )
     )
     ledger_path: str = field(

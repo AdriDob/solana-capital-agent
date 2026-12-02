@@ -81,6 +81,19 @@ class TradeQuote:
     def usd_value_out(self) -> float:
         return self.amount_out * self.price_usd_out
 
+    def to_dict(self) -> dict:
+        return {
+            "input_mint": self.input_mint,
+            "output_mint": self.output_mint,
+            "amount_in": self.amount_in,
+            "amount_out": self.amount_out,
+            "price_usd_in": self.price_usd_in,
+            "price_usd_out": self.price_usd_out,
+            "price_impact_pct": self.price_impact_pct,
+            "route_summary": self.route_summary,
+            "source": self.source,
+        }
+
 
 @dataclass
 class Action:

@@ -45,7 +45,6 @@ class JupiterClient:
                     "outputMint": output_mint,
                     "amount": str(amount_raw),
                     "slippageBps": str(slippage_bps or self.config.slippage_bps),
-                    "onlyDirectRoutes": "false",
                 },
                 timeout=self.config.quote_timeout_s,
             )
